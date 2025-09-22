@@ -1,0 +1,27 @@
+# Plugin managers
+plugged/
+site/pack/*/start/*
+site/pack/*/opt/*
+
+# Packer plugin loader
+plugin/packer_compiled.lua
+
+# Lazy.nvim state
+lazy-lock.json
+
+# Swap, backup, and undo files
+*.swp
+*.swo
+*.bak
+*.tmp
+*.undo
+
+# LSP logs / debug files
+.lsp-log
+log/
+
+# Cache directories
+.cache/
+sessions/
+shada/
+
